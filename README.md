@@ -2,9 +2,17 @@
 
 ### AI-Powered Voice Call Compliance & Risk Monitoring Platform
 
-\<p align="center">   \<strong>Intelligent • Secure • Explainable • Real-Time Compliance\</strong> \</p>
+<p align="center">
+  <strong>Intelligent • Secure • Explainable • Real-Time Compliance</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10+-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
+</p>
 
 ---
 
@@ -19,45 +27,38 @@ It helps organizations identify potentially sensitive information, monitor compl
 ## ✨ Key Features
 
 ### 1. AI-Powered Call Analysis
-
 - Analyze voice call transcripts.
 - Detect sensitive information.
 - Identify potential compliance violations.
 - Generate structured analysis results.
 
 ### 2. PII Detection
-
 - Detect personally identifiable information.
 - Identify sensitive data types.
 - Highlight potential privacy risks.
 
 ### 3. Intelligent Risk Monitoring
-
 - Calculate risk scores.
 - Categorize calls by risk level.
 - Identify high-risk interactions.
 - Support compliance review workflows.
 
 ### 4. Policy Violation Detection
-
 - Detect unauthorized credential requests.
 - Identify multiple policy violations.
 - Evaluate compliance conditions.
 
 ### 5. Compliance Validation
-
 - Mandatory disclosure verification.
 - Invariant validation.
 - Compliance pass/fail evaluation.
 
 ### 6. Audit Logging
-
 - Maintain audit records.
 - Store call analysis information.
 - Support traceability and compliance review.
 
 ### 7. Interactive Dashboard
-
 - Overview of call activity.
 - PII detection statistics.
 - Policy violation metrics.
@@ -68,14 +69,14 @@ It helps organizations identify potentially sensitive information, monitor compl
 
 ## 🖥️ Application Preview
 
-Add your actual application screenshots here after uploading them to your repository.
+The following screenshots can be added after uploading your application images to the repository.
 
-| Dashboard                | Call Analysis                |
-| ------------------------ | ---------------------------- |
+| Dashboard | Call Analysis |
+|---|---|
 | Add dashboard screenshot | Add call analysis screenshot |
 
-| Risk Monitoring                | Compliance                |
-| ------------------------------ | ------------------------- |
+| Risk Monitoring | Compliance |
+|---|---|
 | Add risk monitoring screenshot | Add compliance screenshot |
 
 ---
@@ -83,43 +84,43 @@ Add your actual application screenshots here after uploading them to your reposi
 ## 🏗️ System Architecture
 
 ```text
-                 VOICEGUARD AI
-                       |
-          +------------+------------+
-          |                         |
-     React + Vite              FastAPI
-      Frontend                 Backend
-          |                         |
-          |                    API Router
-          |                         |
-          |             +-----------+-----------+
-          |             |           |           |
-          |         PII Engine  Policy Engine  Risk Engine
-          |             |           |           |
-          |             +-----------+-----------+
-          |                         |
-          |                 Invariant Checker
-          |                         |
-          |                   Audit Service
-          |                         |
-          |                    Database
-          |                         |
-          +---------- API ----------+
+                   VOICEGUARD AI
+                         |
+             +-----------+-----------+
+             |                       |
+        React + Vite              FastAPI
+         Frontend                 Backend
+             |                       |
+             |                   API Router
+             |                       |
+             |          +------------+------------+
+             |          |            |            |
+             |      PII Engine  Policy Engine  Risk Engine
+             |          |            |            |
+             |          +------------+------------+
+             |                       |
+             |                Invariant Checker
+             |                       |
+             |                  Audit Service
+             |                       |
+             |                    Database
+             |                       |
+             +--------- REST API ---+
 ```
 
 ## 🛠️ Technology Stack
 
-| Layer           | Technologies              |
-| --------------- | ------------------------- |
-| Frontend        | React.js, JavaScript, CSS |
-| Build Tool      | Vite                      |
-| Backend         | Python, FastAPI           |
-| API             | REST API                  |
-| Validation      | Pydantic                  |
-| Database        | SQLite                    |
-| Testing         | Pytest                    |
-| API Testing     | Swagger UI                |
-| Version Control | Git, GitHub               |
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, CSS |
+| Build Tool | Vite |
+| Backend | Python, FastAPI |
+| API | REST API |
+| Validation | Pydantic |
+| Database | SQLite |
+| Testing | Pytest |
+| API Testing | Swagger UI |
+| Version Control | Git, GitHub |
 
 ---
 
@@ -145,8 +146,7 @@ VoiceGuard-AI/
 │   │   │   └── audit_service.py
 │   │   └── main.py
 │   │
-│   ├── requirements.txt
-│   └── voiceguard.db
+│   └── requirements.txt
 │
 ├── frontend/
 │   ├── public/
@@ -168,19 +168,24 @@ VoiceGuard-AI/
 │   ├── load_test.py
 │   └── test_invariants.py
 │
+├── .gitignore
 └── README.md
 ```
+
+---
 
 ## ⚙️ Installation & Setup
 
 ### Prerequisites
+
+Make sure you have installed:
 
 - Python 3.10 or above
 - Node.js and npm
 - Git
 - Visual Studio Code
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/prachi280503/VoiceGuard-AI.git
@@ -202,7 +207,7 @@ Create a virtual environment:
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activate the environment on Windows:
 
 ```powershell
 venv\Scripts\activate
@@ -222,19 +227,17 @@ python -m uvicorn app.main:app --reload
 
 Backend URL:
 
-```text
-http://127.0.0.1:8000
-```
+`http://127.0.0.1:8000`
 
-Swagger API documentation:
+Swagger API Documentation:
 
-```text
-http://127.0.0.1:8000/docs
-```
+`http://127.0.0.1:8000/docs`
 
 ### 3. Frontend Setup
 
-Open another terminal:
+Open a second terminal in VS Code.
+
+Navigate to the frontend directory from the project root:
 
 ```bash
 cd frontend
@@ -246,7 +249,7 @@ Install dependencies:
 npm install
 ```
 
-Start the frontend:
+Start the React development server:
 
 ```bash
 npm run dev
@@ -254,25 +257,25 @@ npm run dev
 
 Open the application:
 
-```text
-http://localhost:5173
-```
+`http://localhost:5173`
 
 ---
 
 ## 🔗 API Integration
 
-The frontend communicates with the FastAPI backend through REST API endpoints.
+The React frontend communicates with the FastAPI backend through REST API endpoints.
 
-API version prefix:
+**API Version Prefix:**
 
 ```text
 /api/v1
 ```
 
-Interactive API documentation is available through Swagger UI:
+**Backend API Documentation:**
 
 `http://127.0.0.1:8000/docs`
+
+The API supports call analysis and bulk call processing through the backend routes.
 
 ---
 
@@ -280,28 +283,29 @@ Interactive API documentation is available through Swagger UI:
 
 VoiceGuard AI was evaluated using a local development environment load test.
 
-| Metric          |             Result |
-| --------------- | -----------------: |
-| Total Calls     |             10,000 |
-| Failed Calls    |                  0 |
-| Processing Time |    129.003 seconds |
-| Throughput      | 77.52 calls/second |
+| Performance Metric | Result |
+|---|---:|
+| Total Calls | 10,000 |
+| Failed Calls | 0 |
+| Processing Time | 129.003 seconds |
+| Throughput | 77.52 calls/second |
 
-**Note:** These figures represent a local development benchmark and are not a production capacity guarantee.
+**Note:** These results represent a local development benchmark and are not a production capacity guarantee.
 
 ---
 
 ## 🔒 Security & Privacy
 
-The platform includes:
+VoiceGuard AI incorporates several compliance-oriented mechanisms:
 
-- PII detection mechanisms.
+- PII detection.
 - Sensitive information identification.
 - Policy violation checks.
 - Compliance validation.
+- Invariant verification.
 - Audit record generation.
 
-**Important:** This project is a prototype and should undergo security, privacy, and production-readiness reviews before handling real customer information.
+**Important:** This project is a prototype. It should undergo security, privacy, and production-readiness reviews before being used to process real customer information.
 
 ---
 
@@ -325,7 +329,7 @@ B.Tech – Artificial Intelligence & Machine Learning
 
 GitHub: [@prachi280503](https://github.com/prachi280503)
 
-Project: [VoiceGuard AI](https://github.com/prachi280503/VoiceGuard-AI)
+Project Repository: [VoiceGuard AI](https://github.com/prachi280503/VoiceGuard-AI)
 
 ---
 
@@ -333,4 +337,6 @@ Project: [VoiceGuard AI](https://github.com/prachi280503/VoiceGuard-AI)
 
 If you find this project interesting, consider giving the repository a ⭐ on GitHub!
 
-**Built with ❤️ using React, FastAPI and Python.**
+<p align="center">
+  <strong>Built with ❤️ using React, FastAPI and Python.</strong>
+</p>
