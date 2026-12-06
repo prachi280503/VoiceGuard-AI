@@ -1,16 +1,15 @@
 # 🛡️ VoiceGuard AI
-
 ### AI-Powered Voice Call Compliance & Risk Monitoring Platform
 
 <p align="center">
-  <strong>Intelligent • Secure • Explainable • Real-Time Compliance</strong>
+  **Intelligent • Secure • Explainable • Real-Time Compliance**
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/License-MIT-green" />
 </p>
 
@@ -18,135 +17,46 @@
 
 ## 🚀 Overview
 
-**VoiceGuard AI** is an intelligent voice call compliance and risk monitoring platform designed to analyze call transcripts, detect Personally Identifiable Information (PII), identify policy violations, evaluate risk levels, and maintain audit records.
+**VoiceGuard AI** is an AI-powered voice call compliance and risk monitoring platform designed to analyze voice call data, identify potential compliance risks, and maintain audit records.
 
-The platform combines a modern React dashboard with a Python FastAPI backend to provide an integrated environment for AI-assisted compliance monitoring.
+The platform provides a web-based interface backed by a FastAPI application, enabling users to submit individual or bulk call analysis requests and retrieve audit records.
 
-It helps organizations identify potentially sensitive information, monitor compliance requirements, and understand risk indicators through an intuitive dashboard.
+It aims to make voice call compliance monitoring more intelligent, efficient, and accessible.
 
 ## ✨ Key Features
 
-### 1. AI-Powered Call Analysis
-- Analyze voice call transcripts.
-- Detect sensitive information.
-- Identify potential compliance violations.
-- Generate structured analysis results.
-
-### 2. PII Detection
-- Detect personally identifiable information.
-- Identify sensitive data types.
-- Highlight potential privacy risks.
-
-### 3. Intelligent Risk Monitoring
-- Calculate risk scores.
-- Categorize calls by risk level.
-- Identify high-risk interactions.
-- Support compliance review workflows.
-
-### 4. Policy Violation Detection
-- Detect unauthorized credential requests.
-- Identify multiple policy violations.
-- Evaluate compliance conditions.
-
-### 5. Compliance Validation
-- Mandatory disclosure verification.
-- Invariant validation.
-- Compliance pass/fail evaluation.
-
-### 6. Audit Logging
-- Maintain audit records.
-- Store call analysis information.
-- Support traceability and compliance review.
-
-### 7. Interactive Dashboard
-- Overview of call activity.
-- PII detection statistics.
-- Policy violation metrics.
-- Risk distribution visualization.
-- Call analysis and monitoring interface.
-
----
-
-## 🖥️ Application Preview
-
-The following screenshots can be added after uploading your application images to the repository.
-
-| Dashboard | Call Analysis |
-|---|---|
-| Add dashboard screenshot | Add call analysis screenshot |
-
-| Risk Monitoring | Compliance |
-|---|---|
-| Add risk monitoring screenshot | Add compliance screenshot |
-
----
-
-## 🏗️ System Architecture
-
-```text
-                   VOICEGUARD AI
-                         |
-             +-----------+-----------+
-             |                       |
-        React + Vite              FastAPI
-         Frontend                 Backend
-             |                       |
-             |                   API Router
-             |                       |
-             |          +------------+------------+
-             |          |            |            |
-             |      PII Engine  Policy Engine  Risk Engine
-             |          |            |            |
-             |          +------------+------------+
-             |                       |
-             |                Invariant Checker
-             |                       |
-             |                  Audit Service
-             |                       |
-             |                    Database
-             |                       |
-             +--------- REST API ---+
-```
+- **AI-Powered Call Analysis:** Analyze individual call records.
+- **Bulk Call Analysis:** Submit multiple calls for analysis.
+- **Compliance Monitoring:** Support voice call compliance and risk assessment workflows.
+- **Audit Records:** Retrieve previously generated call audit records.
+- **REST API:** FastAPI-powered backend endpoints.
+- **Interactive Frontend:** React-based user interface.
+- **API Documentation:** Interactive Swagger UI through FastAPI.
+- **Cloud Deployment:** Backend and frontend deployed independently.
 
 ## 🛠️ Technology Stack
 
-| Layer | Technologies |
+| Category | Technologies |
 |---|---|
-| Frontend | React.js, JavaScript, CSS |
+| Frontend | React.js, JavaScript |
 | Build Tool | Vite |
+| Styling | CSS |
 | Backend | Python, FastAPI |
 | API | REST API |
-| Validation | Pydantic |
-| Database | SQLite |
-| Testing | Pytest |
-| API Testing | Swagger UI |
+| Server | Uvicorn |
+| Deployment | Render |
 | Version Control | Git, GitHub |
 
----
-
-## 📂 Project Structure
+## 🏗️ Project Architecture
 
 ```text
 VoiceGuard-AI/
 │
 ├── backend/
 │   ├── app/
-│   │   ├── api/
-│   │   │   └── routes.py
-│   │   ├── core/
-│   │   │   ├── pii_detector.py
-│   │   │   ├── policy_engine.py
-│   │   │   ├── risk_engine.py
-│   │   │   └── invariant_checker.py
-│   │   ├── database/
-│   │   │   └── db.py
-│   │   ├── models/
-│   │   │   └── schemas.py
-│   │   ├── services/
-│   │   │   └── audit_service.py
 │   │   └── main.py
-│   │
-│   └── requirements.txt
+│   ├── requirements.txt
+│   └── ...
 │
 ├── frontend/
 │   ├── public/
@@ -157,45 +67,35 @@ VoiceGuard-AI/
 │   │   ├── App.css
 │   │   ├── index.css
 │   │   └── main.jsx
-│   └── package.json
+│   ├── package.json
+│   └── vite.config.js
 │
 ├── docs/
-│   └── performance_results.md
-│
 ├── sample_data/
-│
 ├── tests/
-│   ├── load_test.py
-│   └── test_invariants.py
-│
 ├── .gitignore
 └── README.md
 ```
 
----
+## ⚙️ Getting Started
 
-## ⚙️ Installation & Setup
-
-### Prerequisites
-
-Make sure you have installed:
-
-- Python 3.10 or above
-- Node.js and npm
-- Git
-- Visual Studio Code
+Follow these instructions to run VoiceGuard AI locally.
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/prachi280503/VoiceGuard-AI.git
+```
 
+### 2. Navigate to the Project
+
+```bash
 cd VoiceGuard-AI
 ```
 
-### 2. Backend Setup
+### 3. Backend Setup
 
-Navigate to the backend directory:
+Open a terminal:
 
 ```bash
 cd backend
@@ -207,9 +107,9 @@ Create a virtual environment:
 python -m venv venv
 ```
 
-Activate the environment on Windows:
+Activate it on Windows:
 
-```powershell
+```bash
 venv\Scripts\activate
 ```
 
@@ -222,22 +122,24 @@ pip install -r requirements.txt
 Start the FastAPI server:
 
 ```bash
-python -m uvicorn app.main:app --reload
+uvicorn app.main:app --reload
 ```
 
-Backend URL:
+Backend will run at:
 
-`http://127.0.0.1:8000`
+```text
+http://127.0.0.1:8000
+```
 
-Swagger API Documentation:
+API documentation:
 
-`http://127.0.0.1:8000/docs`
+```text
+http://127.0.0.1:8000/docs
+```
 
-### 3. Frontend Setup
+### 4. Frontend Setup
 
-Open a second terminal in VS Code.
-
-Navigate to the frontend directory from the project root:
+Open another terminal:
 
 ```bash
 cd frontend
@@ -249,94 +151,66 @@ Install dependencies:
 npm install
 ```
 
-Start the React development server:
+Create a `.env` file inside the frontend folder:
+
+```env
+VITE_API_URL=http://127.0.0.1:8000
+```
+
+Start the frontend:
 
 ```bash
 npm run dev
 ```
 
-Open the application:
-
-`http://localhost:5173`
-
----
-
-## 🔗 API Integration
-
-The React frontend communicates with the FastAPI backend through REST API endpoints.
-
-**API Version Prefix:**
+Frontend will run at:
 
 ```text
-/api/v1
+http://localhost:5173
 ```
 
-**Backend API Documentation:**
+## 🔗 API Endpoints
 
-`http://127.0.0.1:8000/docs`
+The backend exposes the following endpoints through its API interface.
 
-The API supports call analysis and bulk call processing through the backend routes.
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Backend health check |
+| POST | `/api/v1/analyze` | Analyze an individual call |
+| POST | `/api/v1/analyze/bulk` | Analyze multiple calls |
+| GET | `/api/v1/audit/{callId}` | Retrieve a call audit record |
 
----
+### API Documentation
 
-## 📊 Performance Testing
+FastAPI automatically provides interactive API documentation.
 
-VoiceGuard AI was evaluated using a local development environment load test.
+```text
+http://127.0.0.1:8000/docs
+```
 
-| Performance Metric | Result |
-|---|---:|
-| Total Calls | 10,000 |
-| Failed Calls | 0 |
-| Processing Time | 129.003 seconds |
-| Throughput | 77.52 calls/second |
+## 🌐 Live Deployment
 
-**Note:** These results represent a local development benchmark and are not a production capacity guarantee.
+VoiceGuard AI is deployed using Render.
 
----
+| Component | Platform | Status |
+|---|---|---|
+| Frontend | Render Static Site | Live |
+| Backend | Render Web Service | Live |
+| API Documentation | FastAPI Swagger | Live |
 
-## 🔒 Security & Privacy
+### 🚀 Access the Application
 
-VoiceGuard AI incorporates several compliance-oriented mechanisms:
+- **Live Website:** [VoiceGuard AI Frontend](YOUR_FRONTEND_URL)
+- **Backend API:** [VoiceGuard AI Backend](YOUR_BACKEND_URL)
+- **Swagger Documentation:** [Explore API Docs](YOUR_BACKEND_URL/docs)
 
-- PII detection.
-- Sensitive information identification.
-- Policy violation checks.
-- Compliance validation.
-- Invariant verification.
-- Audit record generation.
+> Replace the three placeholder URLs with your actual Render deployment URLs.
 
-**Important:** This project is a prototype. It should undergo security, privacy, and production-readiness reviews before being used to process real customer information.
+## 🔐 Environment Variables
 
----
+The frontend uses Vite environment variables to connect to the backend.
 
-## 🔮 Future Enhancements
+Create a `.env` file inside the frontend directory:
 
-- Real-time voice stream processing.
-- Speech-to-text integration.
-- Advanced machine learning-based risk classification.
-- Role-based authentication and authorization.
-- Advanced compliance reporting.
-- Cloud deployment and scalable infrastructure.
-- Automated alerts for high-risk interactions.
-
----
-
-## 👩‍💻 Author
-
-**Prachi Birle**
-
-B.Tech – Artificial Intelligence & Machine Learning
-
-GitHub: [@prachi280503](https://github.com/prachi280503)
-
-Project Repository: [VoiceGuard AI](https://github.com/prachi280503/VoiceGuard-AI)
-
----
-
-## ⭐ Support
-
-If you find this project interesting, consider giving the repository a ⭐ on GitHub!
-
-<p align="center">
-  <strong>Built with ❤️ using React, FastAPI and Python.</strong>
-</p>
+```env
+V
